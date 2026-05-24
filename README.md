@@ -1,4 +1,22 @@
-## Hi there 👋
+# Hi, I'm Aniket Singh 👋
+
+Final-year B.Tech CSE student passionate about Full-Stack Development and DSA.
+
+## Skills
+- Java
+- React.js
+- Node.js
+- MongoDB
+- SQL
+
+## Projects
+- Edu AI – AI-Powered E-Learning Platform
+- Rayscape Films Website
+
+## Currently Learning
+- DSA
+- Android Development
+- Backend Development
 
 <!--
 **aniket1861/aniket1861** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
